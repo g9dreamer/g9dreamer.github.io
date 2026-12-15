@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esteban León — g9dreamer</title>
+<meta name="description" content="Portafolio de Esteban León Díaz (g9dreamer): estudiante de Ingeniería Civil en Computación en la UTEM. Software de escritorio, herramientas y proyectos personales.">
+<link rel="icon" href="img/esteban.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#inicio">g9dreamer</a>
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <img class="avatar" src="img/esteban.jpg" alt="Foto de Esteban León">
+    <div>
+      <p class="eyebrow">Hola, soy</p>
+      <h1>Esteban León Díaz</h1>
+      <p class="lead">Estudiante de Ingeniería Civil en Computación en la UTEM y Técnico en Telecomunicaciones. Construyo software de escritorio por mi cuenta: lectores, editores y herramientas que yo mismo quería usar.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="https://github.com/g9dreamer" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <div class="about">
+      <p>Soy curioso y autodidacta. Empecé programando para resolver problemas propios y terminé publicando aplicaciones completas, con instalador, pruebas y documentación. Me interesa que el software sea rápido, local y respetuoso con los datos de quien lo usa.</p>
+      <p>Antes de la universidad estudié Telecomunicaciones e hice mi práctica profesional en Traza, diseñando redes de fibra óptica (FTTP) en AutoCAD. Fuera del código dibujo y escribo, lo que se nota en cómo cuido la interfaz de mis programas.</p>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos destacados</h2>
+
+    <article class="project">
+      <div class="project-head">
+        <img src="img/sintaxtrama.png" alt="" class="logo">
+        <div>
+          <h3>SintaxTrama</h3>
+          <p class="tags"><span>Tauri 2</span><span>Rust</span><span>React</span><span>TypeScript</span><span>CodeMirror 6</span></p>
+        </div>
+      </div>
+      <p>Editor local de Markdown y texto para Windows. Pestañas, explorador de carpetas, búsqueda con expresiones regulares, modo de escritura, ortografía en español y recuperación de cambios. Guarda con verificación SHA-256 para no perder nunca un archivo. Sin cuentas, telemetría ni conexión a internet.</p>
+      <p class="facts">Pruebas en Rust y de interfaz con Playwright · Instalador NSIS</p>
+      <div class="links"><a href="https://github.com/g9dreamer/SintaxTrama" target="_blank" rel="noopener">Repositorio →</a></div>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <img src="img/hondana.svg" alt="" class="logo">
+        <div>
+          <h3>Hondana</h3>
+          <p class="tags"><span>C#</span><span>Python</span><span>Java</span><span>WebView2</span></p>
+        </div>
+      </div>
+      <p>Lector de manga de escritorio para Windows con biblioteca, categorías y modos de lectura paginado, vertical, webtoon y doble página. Compatible con los respaldos de Mihon y Tachiyomi, importa y exporta CBZ y funciona con Suwayomi Server como motor local.</p>
+      <p class="facts">Instalador y versión portable · Pruebas de regresión · Licencia MPL-2.0</p>
+      <div class="links"><a href="https://github.com/g9dreamer/Hondana" target="_blank" rel="noopener">Repositorio →</a></div>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <img src="img/ultron.png" alt="" class="logo">
+        <div>
+          <h3>Ultron</h3>
+          <p class="tags"><span>C#</span><span>WPF</span><span>Kotlin</span><span>Jetpack Compose</span><span>TLS</span></p>
+        </div>
+      </div>
+      <p>Telemetría personal para Windows y Android. Muestra CPU, GPU, memoria, discos, red y temperaturas en tiempo real, agrupa procesos por tipo y guarda un historial local. Desde el teléfono se consulta un PC autorizado y se transfieren archivos por la red local con conexión cifrada.</p>
+      <div class="gallery">
+        <img src="img/resumen-windows.jpg" alt="Panel de resumen de Ultron en Windows" loading="lazy">
+        <img src="img/procesos-windows.jpg" alt="Vista de procesos de Ultron en Windows" loading="lazy">
+        <img src="img/concepto-android.jpg" alt="Concepto de la app de Ultron en Android" loading="lazy">
+      </div>
+      <p class="facts">Software de uso personal: el código no es público.</p>
+    </article>
+
+    <h2 class="sub">En desarrollo</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Aurea Sketch</h3>
+        <p class="tags"><span>C++</span><span>Qt Widgets</span></p>
+        <p>Programa de dibujo y edición de imágenes de escritorio.</p>
+      </article>
+      <article class="card">
+        <h3>G9C</h3>
+        <p class="tags"><span>Escritorio</span><span>Móvil</span></p>
+        <p>Calculadora y espacio de trabajo con modos especializados y funcionamiento sin conexión.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="grid skills">
+      <div class="card"><h3>Lenguajes</h3><p>C#, C++, Python, Rust, TypeScript, Kotlin, Java</p></div>
+      <div class="card"><h3>Frameworks</h3><p>Tauri, React, Qt, WPF, Jetpack Compose</p></div>
+      <div class="card"><h3>Herramientas</h3><p>Git y GitHub, Vite, Playwright, AutoCAD, Photoshop, Krita</p></div>
+      <div class="card"><h3>Redes</h3><p>Telecomunicaciones FTTH/FTTP, armado y diagnóstico de computadores</p></div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Una práctica, un trabajo o una idea? Escríbeme.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:g9.dreamer.eleon@gmail.com">g9.dreamer.eleon@gmail.com</a>
+      <a class="btn" href="https://github.com/g9dreamer" target="_blank" rel="noopener">github.com/g9dreamer</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Esteban León Díaz · Santiago, Chile</footer>
+</body>
+</html>
