@@ -4,14 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Esteban León — g9dreamer</title>
-<meta name="description" content="Portafolio de Esteban León Díaz (g9dreamer): estudiante de Ingeniería Civil en Computación en la UTEM. Software de escritorio, herramientas y proyectos personales.">
+<meta name="description" content="Portafolio de Esteban León Díaz (g9dreamer): estudiante de Ingeniería Civil en Computación en la UTEM. Software de escritorio para Windows: un editor de Markdown, un lector de manga y una aplicación de telemetría.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Esteban León — g9dreamer">
+<meta property="og:description" content="Software de escritorio para Windows: SintaxTrama, Hondana y Ultron.">
+<meta property="og:url" content="https://g9dreamer.github.io/">
+<meta property="og:image" content="https://g9dreamer.github.io/img/sintaxtrama-markdown.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://g9dreamer.github.io/">
 <link rel="icon" href="img/avatar.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#proyectos">Saltar a los proyectos</a>
 <header class="nav">
   <a class="brand" href="#inicio">g9dreamer</a>
-  <nav>
+  <nav aria-label="Secciones">
     <a href="#sobre-mi">Sobre mí</a>
     <a href="#proyectos">Proyectos</a>
     <a href="#habilidades">Habilidades</a>
@@ -21,7 +30,7 @@
 
 <main>
   <section id="inicio" class="hero">
-    <img class="avatar" src="img/avatar.jpg" alt="Avatar de g9dreamer">
+    <img class="avatar" src="img/avatar.jpg" alt="Avatar de g9dreamer" width="180" height="180">
     <div>
       <p class="eyebrow">Hola, soy</p>
       <h1>Esteban León Díaz</h1>
@@ -46,45 +55,61 @@
 
     <article class="project">
       <div class="project-head">
-        <img src="img/sintaxtrama.png" alt="" class="logo">
+        <img src="img/sintaxtrama.png" alt="" class="logo" width="56" height="56">
         <div>
           <h3>SintaxTrama</h3>
           <p class="tags"><span>Tauri 2</span><span>Rust</span><span>React</span><span>TypeScript</span><span>CodeMirror 6</span></p>
         </div>
       </div>
-      <p>Editor local de Markdown y texto para Windows. Pestañas, explorador de carpetas, búsqueda con expresiones regulares, modo de escritura, ortografía en español y recuperación de cambios. Guarda con verificación SHA-256 para no perder nunca un archivo. Sin cuentas, telemetría ni conexión a internet.</p>
-      <p class="facts">Pruebas en Rust y de interfaz con Playwright · Instalador NSIS</p>
-      <div class="links"><a href="https://github.com/g9dreamer/SintaxTrama" target="_blank" rel="noopener">Repositorio →</a></div>
+      <p>Editor local de Markdown y texto para Windows. Pestañas, explorador de carpetas, búsqueda con expresiones regulares, una vista de escritura que oculta las marcas de Markdown, ortografía en español y recuperación de cambios. Guarda con verificación SHA-256 para no perder nunca un archivo. Sin cuentas, telemetría ni conexión a internet.</p>
+      <div class="gallery">
+        <figure><a href="img/sintaxtrama-markdown.webp"><img src="img/sintaxtrama-markdown.webp" alt="SintaxTrama en la vista Markdown, con números de línea, pestañas y panel de formato" width="1600" height="867" loading="lazy"></a><figcaption>Vista Markdown</figcaption></figure>
+        <figure><a href="img/sintaxtrama-escritura.webp"><img src="img/sintaxtrama-escritura.webp" alt="SintaxTrama en la vista Escritura, con el documento presentado como una hoja" width="1600" height="867" loading="lazy"></a><figcaption>Vista Escritura</figcaption></figure>
+      </div>
+      <p class="facts">Pruebas en Rust y de interfaz con Playwright · Instalador NSIS · Licencia MIT</p>
+      <div class="links">
+        <a href="https://github.com/g9dreamer/SintaxTrama" target="_blank" rel="noopener">Repositorio →</a>
+        <a href="https://github.com/g9dreamer/SintaxTrama/releases/latest" target="_blank" rel="noopener">Descargar →</a>
+      </div>
     </article>
 
     <article class="project">
       <div class="project-head">
-        <img src="img/hondana.svg" alt="" class="logo">
+        <img src="img/hondana.svg" alt="" class="logo" width="56" height="56">
         <div>
           <h3>Hondana</h3>
           <p class="tags"><span>C#</span><span>Python</span><span>Java</span><span>WebView2</span></p>
         </div>
       </div>
       <p>Lector de manga de escritorio para Windows con biblioteca, categorías y modos de lectura paginado, vertical, webtoon y doble página. Compatible con los respaldos de Mihon y Tachiyomi, importa y exporta CBZ y funciona con Suwayomi Server como motor local.</p>
+      <div class="gallery">
+        <figure><a href="img/hondana-ficha.webp"><img src="img/hondana-ficha.webp" alt="Ficha de una obra en Hondana, con portada, géneros y lista de capítulos" width="1600" height="867" loading="lazy"></a><figcaption>Ficha de la obra y capítulos</figcaption></figure>
+        <figure><a href="img/hondana-lector.webp"><img src="img/hondana-lector.webp" alt="Lector de Hondana en modo webtoon, con barra de progreso y ajustes" width="1600" height="867" loading="lazy"></a><figcaption>Lector en modo webtoon</figcaption></figure>
+      </div>
       <p class="facts">Instalador y versión portable · Pruebas de regresión · Licencia MPL-2.0</p>
-      <div class="links"><a href="https://github.com/g9dreamer/Hondana" target="_blank" rel="noopener">Repositorio →</a></div>
+      <div class="links">
+        <a href="https://github.com/g9dreamer/Hondana" target="_blank" rel="noopener">Repositorio →</a>
+        <a href="https://github.com/g9dreamer/Hondana/releases/latest" target="_blank" rel="noopener">Descargar →</a>
+      </div>
     </article>
 
     <article class="project">
       <div class="project-head">
-        <img src="img/ultron.png" alt="" class="logo">
+        <img src="img/ultron.png" alt="" class="logo" width="56" height="56">
         <div>
           <h3>Ultron</h3>
           <p class="tags"><span>C#</span><span>WPF</span><span>Kotlin</span><span>Jetpack Compose</span><span>TLS</span></p>
         </div>
       </div>
-      <p>Telemetría personal para Windows y Android. Muestra CPU, GPU, memoria, discos, red y temperaturas en tiempo real, agrupa procesos por tipo y guarda un historial local. Desde el teléfono se consulta un PC autorizado y se transfieren archivos por la red local con conexión cifrada.</p>
+      <p>Telemetría personal para Windows y Android. Muestra CPU, GPU, memoria, discos, red y temperaturas en tiempo real, agrupa procesos por tipo y guarda un historial local con alertas e incidentes. Tiene dos estilos visuales y un panel de resumen configurable. Desde el teléfono se consulta un PC autorizado y se transfieren archivos por la red local con conexión cifrada.</p>
       <div class="gallery">
-        <img src="img/resumen-windows.jpg" alt="Panel de resumen de Ultron en Windows" loading="lazy">
-        <img src="img/procesos-windows.jpg" alt="Vista de procesos de Ultron en Windows" loading="lazy">
-        <img src="img/concepto-android.jpg" alt="Concepto de la app de Ultron en Android" loading="lazy">
+        <figure><a href="img/ultron-resumen.webp"><img src="img/ultron-resumen.webp" alt="Panel de resumen de Ultron con uso de CPU, GPU, RAM, disco, red y alertas" width="1600" height="900" loading="lazy"></a><figcaption>Resumen del sistema</figcaption></figure>
+        <figure><a href="img/ultron-procesos.webp"><img src="img/ultron-procesos.webp" alt="Vista de procesos de Ultron agrupados por aplicaciones, servicios y sistema" width="1600" height="900" loading="lazy"></a><figcaption>Procesos agrupados por tipo</figcaption></figure>
+        <figure><a href="img/ultron-cpu.webp"><img src="img/ultron-cpu.webp" alt="Vista de CPU de Ultron con historial de uso y carga por hilo" width="1600" height="900" loading="lazy"></a><figcaption>CPU e historial por hilo</figcaption></figure>
+        <figure><a href="img/ultron-termica.webp"><img src="img/ultron-termica.webp" alt="Vista térmica de Ultron con temperaturas de CPU y GPU por sensor" width="1600" height="900" loading="lazy"></a><figcaption>Sensores térmicos</figcaption></figure>
+        <figure><a href="img/concepto-android.jpg"><img src="img/concepto-android.jpg" alt="Concepto de la app de Ultron en Android" width="1280" height="828" loading="lazy"></a><figcaption>App de Android (concepto)</figcaption></figure>
       </div>
-      <p class="facts">Software de uso personal: el código no es público.</p>
+      <p class="facts">Capturas de la versión 0.4.24 para Windows con datos reales · Más de 290 comprobaciones automáticas · Software de uso personal: el código no es público.</p>
     </article>
 
   </section>
@@ -110,5 +135,28 @@
 </main>
 
 <footer>© 2026 Esteban León Díaz · Santiago, Chile</footer>
+
+<dialog id="visor" aria-label="Captura ampliada">
+  <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+  <img alt="">
+  <p class="pie"></p>
+</dialog>
+<script>
+  const visor = document.getElementById('visor');
+  const foto = visor.querySelector('img');
+  const pie = visor.querySelector('.pie');
+  document.querySelectorAll('.gallery a').forEach(enlace => {
+    enlace.addEventListener('click', e => {
+      if (!visor.showModal) return;
+      e.preventDefault();
+      const img = enlace.querySelector('img');
+      foto.src = enlace.href; foto.alt = img.alt;
+      const leyenda = enlace.parentElement.querySelector('figcaption');
+      pie.textContent = leyenda ? leyenda.textContent : '';
+      visor.showModal();
+    });
+  });
+  visor.addEventListener('click', e => { if (e.target === visor || e.target.closest('.cerrar')) visor.close(); });
+</script>
 </body>
 </html>
